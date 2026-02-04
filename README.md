@@ -4,6 +4,10 @@
 
 DevPulse is a modern Progressive Web App (PWA) designed to give you full control over your developer news feed. Unlike standard platforms that bombard you with algorithmic suggestions, DevPulse lets you curate your specific interests and uses **Local AI** to summarize articles on your own device—ensuring your reading habits remain private.
 
+<img width="394" height="866" alt="Screenshot at Feb 04 16-47-13" src="https://github.com/user-attachments/assets/c5db6620-f8f5-42aa-8c60-9b4f7f4cf198" />
+<img width="392" height="860" alt="Screenshot at Feb 04 16-47-26" src="https://github.com/user-attachments/assets/0d4fa624-d685-4a5e-8b90-61110b2a741b" />
+<img width="394" height="864" alt="Screenshot at Feb 04 16-50-20" src="https://github.com/user-attachments/assets/6505d861-ab5b-417b-8da2-c55a3c35d00b" />
+<img width="389" height="861" alt="Screenshot at Feb 04 16-52-51" src="https://github.com/user-attachments/assets/ef19705b-2aa8-449b-9c78-94ba4c833970" />
 
 ## ✨ Key Features
 
